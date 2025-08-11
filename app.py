@@ -7,8 +7,7 @@ import numpy as np
 import pandas as pd
 import datetime as dt
 
-# Se realiza un cambio sobre la rama 
-# Se realiza un cambio sobre la rama main para subir a remoto
+# Cambio al archivo de mi compañero
 
 app = dash.Dash(
     __name__,
